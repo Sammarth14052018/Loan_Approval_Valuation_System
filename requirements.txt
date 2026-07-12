@@ -1,0 +1,10 @@
+pandas
+numpy
+streamlit
+numpy 
+scikit-learn==1.7.1
+joblib
+PyYAML
+matplotlib
+seaborn
+shap==0.50.0

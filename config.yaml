@@ -1,0 +1,17 @@
+models:
+  classifier: "Models/stage_1_rf_classifier_pipeline.pkl"
+  regressor: "Models/stage_2_rf_regression_pipeline.pkl"
+
+ui:
+  default_inputs:
+    no_of_dependents: 0
+    education: "Graduate"
+    self_employed: "No"
+    income_annum: 500000.0
+    cibil_score: 700
+    bank_asset_value: 100000.0
+    residential_assets_value: 2000000.0
+    commercial_assets_value: 500000.0
+    luxury_assets_value: 0.0
+    loan_amount: 100000.0
+    loan_term: 10
